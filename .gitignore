@@ -1,0 +1,11 @@
+# Root level ignores
+.DS_Store
+
+# Nested ignores
+celestia-frontend/node_modules/
+celestia-frontend/dist/
+celestia-frontend/.env
+
+celestia-backend/node_modules/
+celestia-backend/.env
+celestia-backend/uploads/

@@ -1,0 +1,324 @@
+.cart-page-container {
+  width: 100%;
+  background: var(--cream);
+  min-height: 80vh;
+}
+
+.cart-page-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 1.5rem;
+}
+
+.cart-page-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin-bottom: 2rem;
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 0.8rem;
+}
+
+/* Empty State */
+.cart-empty-state {
+  text-align: center;
+  padding: 5rem 1.5rem;
+  background: var(--blush);
+  border: var(--border);
+  border-radius: 20px;
+}
+
+.cart-empty-emoji {
+  font-size: 4.5rem;
+  margin-bottom: 1rem;
+}
+
+.cart-empty-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.cart-empty-subtext {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+/* Side-by-side grid */
+.cart-layout-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Items List Column */
+.cart-items-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cart-item-card {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: #FDFBF9;
+  border: var(--border);
+  border-radius: 16px;
+  align-items: start;
+}
+
+.cart-item-image {
+  width: 100px;
+  height: 100px;
+  aspect-ratio: 1;
+  background: #F0E4DC;
+  border: 1px solid rgba(26, 18, 24, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.cart-item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cart-item-info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.cart-item-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+.cart-item-price {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.cart-item-size {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.cart-item-size span {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.cart-item-unit-price {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.cart-item-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.8rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Quantity controls */
+.cart-qty-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-qty-btn {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--ink);
+  background: transparent;
+  cursor: pointer;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: background 0.15s;
+}
+
+.cart-qty-btn:hover {
+  background: var(--blush);
+}
+
+.cart-qty-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  min-width: 24px;
+  text-align: center;
+}
+
+.cart-item-remove-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  transition: color 0.15s;
+}
+
+.cart-item-remove-btn:hover {
+  color: var(--rust);
+}
+
+/* Order Summary Column */
+.cart-summary-column {
+  position: sticky;
+  top: 90px;
+}
+
+.cart-summary-card {
+  background: var(--blush);
+  border: var(--border);
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.summary-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 8px;
+  margin: 0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.summary-row span:last-child {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.shipping-free {
+  color: var(--rust) !important;
+}
+
+.summary-divider {
+  border: none;
+  border-top: 1px solid rgba(26, 18, 24, 0.12);
+  margin: 0.5rem 0;
+}
+
+.total-row {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.total-row span:last-child {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.02em;
+}
+
+.summary-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 0.5rem;
+}
+
+.btn-checkout {
+  width: 100%;
+  min-height: 48px;
+  justify-content: center;
+}
+
+.btn-keep-shopping {
+  width: 100%;
+  min-height: 48px;
+  justify-content: center;
+}
+
+.summary-disclaimer {
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* RESPONSIVE LAYOUTS */
+
+@media (max-width: 1024px) {
+  .cart-layout-grid {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-layout-grid {
+    grid-template-columns: 1fr; /* stack summary below items list */
+    gap: 2.5rem;
+  }
+  
+  .cart-summary-column {
+    position: static;
+  }
+
+  .cart-item-card {
+    padding: 1.2rem;
+    gap: 1rem;
+  }
+  
+  .cart-item-image {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+  }
+
+  .cart-qty-btn {
+    width: 36px; /* larger tap targets on mobile */
+    height: 36px;
+  }
+
+  .btn-checkout, .btn-keep-shopping {
+    min-height: 52px; /* touch-friendly buttons on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-item-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .cart-item-image {
+    width: 100%;
+    height: 120px;
+    aspect-ratio: 16/9;
+  }
+}
