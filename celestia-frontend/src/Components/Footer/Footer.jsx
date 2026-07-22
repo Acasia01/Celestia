@@ -9,11 +9,6 @@ export default function Footer() {
           <div className="footer-brand-col">
             <p className="footer-logo">CELESTIA</p>
             <p className="footer-tagline">Wear the cosmos</p>
-            <p className="footer-desc">
-              Bold. Feminine. Unbothered.<br />
-              Clothing, jewellery, bags, footwear,<br />
-              beauty & fragrance — all under one universe.
-            </p>
           </div>
 
           {[

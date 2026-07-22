@@ -8,6 +8,21 @@ export const WishlistProvider = ({ children }) => {
   const { user } = useAuth();
   const [wishlist, setWishlist] = useState([]);
 
+  React.useEffect(() => {
+    if (user) {
+      api.get('/auth/me')
+        .then(({ data }) => {
+          if (data.user && data.user.wishlist) {
+            setWishlist(data.user.wishlist.map(p => p._id || p));
+          }
+        })
+        .catch(() => {});
+    } else {
+      setWishlist([]);
+    }
+  }, [user]);
+
+
   const toggle = useCallback(async (productId) => {
     if (!user) return false; // signal to show auth modal
     try {

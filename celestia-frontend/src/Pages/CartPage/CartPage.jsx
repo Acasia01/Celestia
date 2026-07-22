@@ -32,7 +32,7 @@ export default function CartPage() {
           </div>
         ) : (
           <div className="cart-layout-grid">
-            
+
             {/* Items Column */}
             <div className="cart-items-column">
               {items.map((item) => (
@@ -48,20 +48,20 @@ export default function CartPage() {
                       <p className="cart-item-name">{item.name}</p>
                       <p className="cart-item-price">₹{(item.price * item.qty).toLocaleString('en-IN')}</p>
                     </div>
-                    
+
                     <p className="cart-item-size">Size: <span>{item.size}</span></p>
                     <p className="cart-item-unit-price">Unit Price: ₹{item.price.toLocaleString('en-IN')}</p>
 
                     <div className="cart-item-actions-row">
                       <div className="cart-qty-picker">
-                        <button 
+                        <button
                           onClick={() => updateQty(item._id, item.size, item.qty - 1)}
                           className="cart-qty-btn"
                         >
                           −
                         </button>
                         <span className="cart-qty-value">{item.qty}</span>
-                        <button 
+                        <button
                           onClick={() => updateQty(item._id, item.size, item.qty + 1)}
                           className="cart-qty-btn"
                         >
@@ -69,7 +69,7 @@ export default function CartPage() {
                         </button>
                       </div>
 
-                      <button 
+                      <button
                         onClick={() => removeItem(item._id, item.size)}
                         className="cart-item-remove-btn"
                       >
@@ -86,28 +86,28 @@ export default function CartPage() {
               <div className="cart-summary-card">
                 <h2 className="summary-title">ORDER SUMMARY</h2>
 
-                <div className="summary-row">
-                  <span>Subtotal ({itemCount} items)</span>
-                  <span>₹{subtotal.toLocaleString('en-IN')}</span>
-                </div>
-                
-                <div className="summary-row">
-                  <span>Shipping</span>
-                  <span className={shipping === 0 ? 'shipping-free' : ''}>
-                    {shipping === 0 ? 'FREE' : `₹${shipping}`}
-                  </span>
-                </div>
+                <div className="summary-details-inner">
+                  <div className="summary-row">
+                    <span>Subtotal ({itemCount} items)</span>
+                    <span>₹{subtotal.toLocaleString('en-IN')}</span>
+                  </div>
 
-                <div className="summary-row">
-                  <span>GST (18%)</span>
-                  <span>₹{tax.toLocaleString('en-IN')}</span>
-                </div>
+                  <div className="summary-row">
+                    <span>Shipping</span>
+                    <span className={shipping === 0 ? 'shipping-free' : ''}>
+                      {shipping === 0 ? 'FREE' : `₹${shipping}`}
+                    </span>
+                  </div>
 
-                <hr className="summary-divider" />
+                  <div className="summary-row">
+                    <span>GST (18%)</span>
+                    <span>₹{tax.toLocaleString('en-IN')}</span>
+                  </div>
 
-                <div className="summary-row total-row">
-                  <span>Total</span>
-                  <span>₹{total.toLocaleString('en-IN')}</span>
+                  <div className="summary-row total-row">
+                    <span>Total</span>
+                    <span>₹{total.toLocaleString('en-IN')}</span>
+                  </div>
                 </div>
 
                 <div className="summary-actions">

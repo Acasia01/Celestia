@@ -67,17 +67,16 @@ export default function HomePage() {
         <div className="hero-left">
           <p className="hero-tag">
             <span className="hero-line" />
-            SS 2025 Drop
+            THE CELESTIA SIGNATURE
           </p>
 
           <h1 className="hero-title">
-            WEAR THE<br />
-            COSMOS
+            RADIATE YOUR<br />
+            ENERGY
           </h1>
 
           <p className="hero-desc">
-            Bold drops. Feminine energy. Clothing, jewellery, bags,
-            beauty & fragrance — all under one universe.
+            Step into a world of bold aesthetics. Carefully curated clothing, jewellery, and fragrances designed to make you the center of gravity.
           </p>
 
           <div className="hero-btns">
@@ -85,7 +84,7 @@ export default function HomePage() {
               className="btn-blk"
               onClick={() => navigate("/shop")}
             >
-              Shop All Drops
+              EXPLORE THE UNIVERSE
             </button>
           </div>
         </div>

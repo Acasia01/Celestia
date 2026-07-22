@@ -114,32 +114,53 @@
 
 @media (max-width: 480px) {
   .footer {
-    text-align: center;
+    text-align: left;
+    padding: 2rem 1.2rem 1.5rem;
   }
   
   .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 2.2rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem 0.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
   }
   
   .footer-brand-col {
-    grid-column: span 1;
+    grid-column: span 3;
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
   }
   
+  .footer-logo {
+    margin-bottom: 0.4rem;
+  }
+
+  .footer-tagline {
+    margin-bottom: 0.6rem;
+  }
+
   .footer-desc {
+    font-size: 0.7rem;
+    line-height: 1.5;
     max-width: 100%;
   }
 
+  .footer-heading {
+    margin-bottom: 0.6rem;
+  }
+
   .footer-links {
-    align-items: center;
+    align-items: flex-start;
+    gap: 0.4rem;
   }
 
   .footer-bottom {
     flex-direction: column;
     align-items: center;
-    gap: 0.6rem;
+    text-align: center;
+    gap: 0.5rem;
+    font-size: 0.55rem;
   }
 }
